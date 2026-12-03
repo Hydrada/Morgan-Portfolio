@@ -9,7 +9,7 @@
   --accent: #17695b;
   --accent-dark: #0d463e;
   --blue: #2e5e86;
-  --gold: #b8792a;
+  --gold: #8b531e;
   --shadow-sm: 0 10px 30px rgba(21, 28, 26, 0.08);
   --shadow-lg: 0 24px 80px rgba(21, 28, 26, 0.14);
   font-family:
@@ -551,4 +551,19 @@ footer {
     grid-template-columns: 1fr;
     gap: 8px;
   }
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 16px;
+  background: #fff;
+  color: #1b211d;
+  transform: translateY(calc(-100% - 24px));
+}
+
+.skip-link:focus {
+  transform: none;
 }
