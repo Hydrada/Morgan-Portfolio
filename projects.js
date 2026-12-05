@@ -56,6 +56,20 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
+    title: "Realm of Crafts — 3D Asset Pipeline & Client Contributions",
+    slug: "realm-of-crafts-3d-assets",
+    category: "Mods",
+    summary:
+      "Shipped seven merged production updates to the browser MMORPG Realm of Crafts: 40+ rigged Meshopt-compressed glTF characters, NPCs, creatures, and PBR dragons, 5-clip combat animations, and Three.js player stance/armor fixes — backed by automated Blender Python, Khronos glTF (E0/W0), and headless Playwright verification.",
+    status: "Live contribution",
+    stack: ["Blender Python", "Three.js", "glTF / Meshopt", "Playwright QA"],
+    source: "https://barebones-woodlands.brandondawson101.workers.dev/",
+    featured: true,
+    links: [
+      { label: "Live game", href: "https://barebones-woodlands.brandondawson101.workers.dev/" }
+    ]
+  },
+  {
     title: "HydrantLoop Field Calculators",
     slug: "hydrantloop-field-calculators",
     category: "Field Software",
