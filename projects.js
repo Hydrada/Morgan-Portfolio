@@ -70,12 +70,12 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    title: "Realm of Crafts — 3D Asset Pipeline & Client Contributions",
+    title: "Realm of Crafts — Game Developer & 3D Asset Pipeline",
     slug: "realm-of-crafts-3d-assets",
     category: "Mods",
     summary:
-      "Shipped seven merged production updates to the browser MMORPG Realm of Crafts: 40+ rigged Meshopt-compressed glTF characters, NPCs, creatures, and PBR dragons, 5-clip combat animations, and Three.js player stance/armor fixes — backed by automated Blender Python, Khronos glTF (E0/W0), and headless Playwright verification.",
-    status: "Live contribution",
+      "Game developer on the live browser MMORPG Realm of Crafts: built 40+ rigged Meshopt-compressed glTF NPCs, wildlife, monsters, bosses, PBR dragons, armor sets, weapons, 5-clip combat animations, and Three.js client stance/armor fixes — backed by automated Blender Python, Khronos glTF (E0/W0), and headless Playwright verification.",
+    status: "Game developer · Live",
     stack: ["Blender Python", "Three.js", "glTF / Meshopt", "Playwright QA"],
     source: "https://barebones-woodlands.brandondawson101.workers.dev/",
     featured: true,
