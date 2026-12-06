@@ -74,9 +74,9 @@ window.PORTFOLIO_PROJECTS = [
     slug: "realm-of-crafts-3d-assets",
     category: "Mods",
     summary:
-      "Game developer on the live browser MMORPG Realm of Crafts: built original rigged Meshopt-compressed glTF NPCs, wildlife, elementals, monsters, bosses, weapons, combat animations, and Three.js client stance/armor fixes — backed by automated Blender Python, Khronos glTF (E0/W0), and headless Playwright verification.",
+      "Game developer on the live MMORPG Realm of Crafts: shipped 13 merged production updates covering 100% 3D NPCs (157/157), 100% 3D mobs (73/73), 100% skill pets, 24 sculpted 3D world packs (277 models), Coin Purse, bank loadout previews, HUD overhaul, GPU FPS optimization, and an experimental D3D12 native client (144 FPS / 99 MiB).",
     status: "Game developer · Live",
-    stack: ["Blender Python", "Three.js", "glTF / Meshopt", "Playwright QA"],
+    stack: ["Blender Python", "Three.js", "glTF / Meshopt", "D3D12", "Playwright QA"],
     source: "https://barebones-woodlands.brandondawson101.workers.dev/",
     featured: true,
     links: [
