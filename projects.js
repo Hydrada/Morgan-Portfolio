@@ -1,5 +1,19 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    title: "UtiliFolio (Native C++23 / WinUI 3)",
+    slug: "utilifolio",
+    category: "Field Software",
+    summary:
+      "Self-contained offline Windows desktop app rebuilt natively in C++23, WinUI 3, Win2D, and SQLite for municipal water and sewer tie cards — with a hardware-accelerated sketch studio, 23 house presets, local revision history, and 300 DPI LZW TIFF export. Now in active field use while remaining tweaks are tuned on real cards.",
+    status: "Active field preview",
+    stack: ["C++23", "WinUI 3", "Win2D", "SQLite", "Offline Desktop"],
+    source: "https://utilifolio.com/",
+    featured: true,
+    links: [
+      { label: "Product site", href: "https://utilifolio.com/" }
+    ]
+  },
+  {
     title: "HydrantLoop",
     slug: "hydrantloop",
     category: "Field Software",
