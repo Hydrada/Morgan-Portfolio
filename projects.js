@@ -84,6 +84,20 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
+    title: "Oakshield — Unreal Engine 5.7 C++ Front End",
+    slug: "oakshield",
+    category: "Mods",
+    summary:
+      "Independent, MIT-licensed Unreal Engine 5.7 C++ front end for Fable 2: Return to Albion (ships zero game assets or binaries). Features custom .bnk/.mdl/.tex/.ehf/.water decoders, native Gameface .bgf HUD rendering in UE Slate, 48 kHz XAudio2 audio, PC-first KBM prompts, read-only .f2mod Lua host, and static-entity instancing + parallel skinning delivering a 4.7× speedup (21 → 100+ FPS, 0 hitches).",
+    status: "Open-source · MIT",
+    stack: ["Unreal Engine 5.7", "C++", "Slate / D3D12", "Custom Decoders", "Performance"],
+    source: "https://github.com/Hydrada/Oakshield",
+    featured: true,
+    links: [
+      { label: "GitHub", href: "https://github.com/Hydrada/Oakshield" }
+    ]
+  },
+  {
     title: "HydrantLoop Field Calculators",
     slug: "hydrantloop-field-calculators",
     category: "Field Software",
